@@ -1,0 +1,1659 @@
+{
+  "title": "Denis Turbin | UI/AI Designer - Interfaces That Convert",
+  "description": "UI/AI Designer from Yerevan crafting interfaces that convert and inspire. Specializing in Framer, web and mobile design. Available for projects and collaborations.",
+  "fonts": [
+    "Times",
+    "sans-serif",
+    "\"Helvetica Now Display Regular\", sans-serif",
+    "\"Helvetica Now Display Regular\", \"Helvetica Now Display Regular Placeholder\", sans-serif",
+    "\"Nyght Serif Regular Italic\", \"Nyght Serif Regular Italic Placeholder\", serif",
+    "\"Nyght Serif Light Italic\", \"Nyght Serif Light Italic Placeholder\", serif",
+    "\"Helvetica Now Display Light\", \"Helvetica Now Display Light Placeholder\", sans-serif",
+    "\"Noto Sans Old Hungarian\", \"Noto Sans Old Hungarian Placeholder\", sans-serif",
+    "\"Nyght Serif Regular\", \"Nyght Serif Regular Placeholder\", serif"
+  ],
+  "images": [
+    {
+      "src": "https://framerusercontent.com/images/Y3dfdC1hROE9nugsAyV5vy17avU.png?width=2688&height=1792",
+      "alt": "A tranquil seascape at dusk, featuring dark clouds reflecting on calm waters under a starry sky.",
+      "width": 1440,
+      "height": 959,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/0C1vcaxEogwurJk85QmyxdnhYVQ.svg?width=10&height=10",
+      "alt": "",
+      "width": 10,
+      "height": 10,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/0C1vcaxEogwurJk85QmyxdnhYVQ.svg?width=10&height=10",
+      "alt": "",
+      "width": 10,
+      "height": 10,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/p5zQVb2EmUOwqeODVyfVwiN99g.svg?width=222&height=30",
+      "alt": "",
+      "width": 222,
+      "height": 30,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/2QNTjNPcTqbXDNeLZu9nvQ5cfk.svg?width=14&height=14",
+      "alt": "",
+      "width": 14,
+      "height": 14,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/aMvlai8Vngh7KhZZleNO5D2uR08.svg?width=676&height=1",
+      "alt": "",
+      "width": 676,
+      "height": 1,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/59R9fB43t4E5L14HoCF916u1S1c.svg?width=14&height=14",
+      "alt": "",
+      "width": 14,
+      "height": 14,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/el0bd5Q2CyO8FXhI7zhWpc1Tk.svg?width=676&height=1",
+      "alt": "",
+      "width": 678,
+      "height": 1,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/aMvlai8Vngh7KhZZleNO5D2uR08.svg?width=676&height=1",
+      "alt": "",
+      "width": 678,
+      "height": 1,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/aMvlai8Vngh7KhZZleNO5D2uR08.svg?width=676&height=1",
+      "alt": "",
+      "width": 678,
+      "height": 1,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/aMvlai8Vngh7KhZZleNO5D2uR08.svg?width=676&height=1",
+      "alt": "",
+      "width": 678,
+      "height": 1,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/agXsgmleaG7mnoT9MwqknJUHC7U.svg?width=495&height=1",
+      "alt": "",
+      "width": 495,
+      "height": 1,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/agXsgmleaG7mnoT9MwqknJUHC7U.svg?width=495&height=1",
+      "alt": "",
+      "width": 495,
+      "height": 1,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/agXsgmleaG7mnoT9MwqknJUHC7U.svg?width=495&height=1",
+      "alt": "",
+      "width": 495,
+      "height": 1,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/agXsgmleaG7mnoT9MwqknJUHC7U.svg?width=495&height=1",
+      "alt": "",
+      "width": 495,
+      "height": 1,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/IibIxcd8WPeNh4etLbvHEiS4n4.svg?width=11&height=10",
+      "alt": "",
+      "width": 11,
+      "height": 10,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/WpMyc9lkWKOoXPYkfxLO3qnRvU.svg?width=1&height=142",
+      "alt": "",
+      "width": 1,
+      "height": 142,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/1WSS3V7l5w2a001nHkjbYeCg.png?width=62&height=48",
+      "alt": "",
+      "width": 62,
+      "height": 48,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/kS6qh25ivgO2vIcns5k3DkxCZI.png?width=210&height=218",
+      "alt": "",
+      "width": 210,
+      "height": 218,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/WpMyc9lkWKOoXPYkfxLO3qnRvU.svg?width=1&height=142",
+      "alt": "",
+      "width": 1,
+      "height": 142,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/HWSQ8EWOgBXwM5UKNgzGXNnXc.png?width=66&height=48",
+      "alt": "",
+      "width": 66,
+      "height": 48,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/WpMyc9lkWKOoXPYkfxLO3qnRvU.svg?width=1&height=142",
+      "alt": "",
+      "width": 1,
+      "height": 142,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/Zh9pBL9aodxx9DRYQfM1VRR4bjg.png?width=34&height=48",
+      "alt": "",
+      "width": 34,
+      "height": 48,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/WpMyc9lkWKOoXPYkfxLO3qnRvU.svg?width=1&height=142",
+      "alt": "",
+      "width": 1,
+      "height": 142,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/4QAx5HqHBHWhdlYxUordAvU4gxg.png?width=76&height=48",
+      "alt": "",
+      "width": 76,
+      "height": 48,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/IibIxcd8WPeNh4etLbvHEiS4n4.svg?width=11&height=10",
+      "alt": "",
+      "width": 11,
+      "height": 10,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/UBUYGgUqifFbtA0ezwFPvDm2Q.svg?width=20&height=20",
+      "alt": "",
+      "width": 20,
+      "height": 20,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/UBUYGgUqifFbtA0ezwFPvDm2Q.svg?width=20&height=20",
+      "alt": "",
+      "width": 20,
+      "height": 20,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/UBUYGgUqifFbtA0ezwFPvDm2Q.svg?width=20&height=20",
+      "alt": "",
+      "width": 20,
+      "height": 20,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/UBUYGgUqifFbtA0ezwFPvDm2Q.svg?width=20&height=20",
+      "alt": "",
+      "width": 20,
+      "height": 20,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/UBUYGgUqifFbtA0ezwFPvDm2Q.svg?width=20&height=20",
+      "alt": "",
+      "width": 20,
+      "height": 20,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/UBUYGgUqifFbtA0ezwFPvDm2Q.svg?width=20&height=20",
+      "alt": "",
+      "width": 20,
+      "height": 20,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/UBUYGgUqifFbtA0ezwFPvDm2Q.svg?width=20&height=20",
+      "alt": "",
+      "width": 20,
+      "height": 20,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/UBUYGgUqifFbtA0ezwFPvDm2Q.svg?width=20&height=20",
+      "alt": "",
+      "width": 20,
+      "height": 20,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/UBUYGgUqifFbtA0ezwFPvDm2Q.svg?width=20&height=20",
+      "alt": "",
+      "width": 20,
+      "height": 20,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/UBUYGgUqifFbtA0ezwFPvDm2Q.svg?width=20&height=20",
+      "alt": "",
+      "width": 20,
+      "height": 20,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/vgPaIRAajM1EYbUs5Tn7pmOs.svg?width=14&height=14",
+      "alt": "",
+      "width": 14,
+      "height": 14,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/WAYQnrkYPgQbxICe094l1rZ3Qk.png?width=586&height=952",
+      "alt": "",
+      "width": 293,
+      "height": 476,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/I1hJaT0mWg8BuT4tBBKP5cehv8.png?width=530&height=1420",
+      "alt": "",
+      "width": 265,
+      "height": 710,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/RnlKaO71ikEFCYUVmpb0exaE.svg?width=10&height=10",
+      "alt": "",
+      "width": 10,
+      "height": 10,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/DRkpjYYQbbClZNQHpefD6jPNN4.png?width=928&height=1232",
+      "alt": "",
+      "width": 24,
+      "height": 31,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/Rb6N1JSTpwfXQqbd3RSscgK6tYc.png?width=1282&height=1450",
+      "alt": "A time-lapse of dark clouds drifting across the sky, creating a dynamic, atmospheric scene.",
+      "width": 676,
+      "height": 764,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/zH3O8PNUp2ux3unMGHHbJdik.svg?width=655&height=1",
+      "alt": "",
+      "width": 657,
+      "height": 1,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/p5zQVb2EmUOwqeODVyfVwiN99g.svg?width=222&height=30",
+      "alt": "",
+      "width": 222,
+      "height": 30,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/2QNTjNPcTqbXDNeLZu9nvQ5cfk.svg?width=14&height=14",
+      "alt": "",
+      "width": 14,
+      "height": 14,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/0C1vcaxEogwurJk85QmyxdnhYVQ.svg?width=10&height=10",
+      "alt": "",
+      "width": 10,
+      "height": 10,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/ciEBDSmuMgdYiBTREP0O12Eb4.png?width=604&height=306",
+      "alt": "",
+      "width": 188,
+      "height": 95,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/sqnttBuHmgLhKNmKU0L6XAslkkI.svg?width=1&height=192",
+      "alt": "",
+      "width": 1,
+      "height": 192,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/Br2vYlwn3sBWBEhYG8RUFFa7Spo.png?width=580&height=306",
+      "alt": "",
+      "width": 180,
+      "height": 94,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/rztO3B4nmPiQh9HAGl9QUnoJM.svg?width=1&height=214",
+      "alt": "",
+      "width": 1,
+      "height": 214,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/ehcF7gypR40wP0Uk6qdi0B9HA.png?width=640&height=306",
+      "alt": "",
+      "width": 199,
+      "height": 95,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/FCacSEP8jyn9Hlx2pQDhaQAxKuY.svg?width=20&height=20",
+      "alt": "",
+      "width": 20,
+      "height": 20,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/FCacSEP8jyn9Hlx2pQDhaQAxKuY.svg?width=20&height=20",
+      "alt": "",
+      "width": 20,
+      "height": 20,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/FCacSEP8jyn9Hlx2pQDhaQAxKuY.svg?width=20&height=20",
+      "alt": "",
+      "width": 20,
+      "height": 20,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/FCacSEP8jyn9Hlx2pQDhaQAxKuY.svg?width=20&height=20",
+      "alt": "",
+      "width": 20,
+      "height": 20,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/FCacSEP8jyn9Hlx2pQDhaQAxKuY.svg?width=20&height=20",
+      "alt": "",
+      "width": 20,
+      "height": 20,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/FCacSEP8jyn9Hlx2pQDhaQAxKuY.svg?width=20&height=20",
+      "alt": "",
+      "width": 20,
+      "height": 20,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/FCacSEP8jyn9Hlx2pQDhaQAxKuY.svg?width=20&height=20",
+      "alt": "",
+      "width": 20,
+      "height": 20,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/FCacSEP8jyn9Hlx2pQDhaQAxKuY.svg?width=20&height=20",
+      "alt": "",
+      "width": 20,
+      "height": 20,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/FCacSEP8jyn9Hlx2pQDhaQAxKuY.svg?width=20&height=20",
+      "alt": "",
+      "width": 20,
+      "height": 20,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/0C1vcaxEogwurJk85QmyxdnhYVQ.svg?width=10&height=10",
+      "alt": "",
+      "width": 10,
+      "height": 10,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/p5zQVb2EmUOwqeODVyfVwiN99g.svg?width=222&height=30",
+      "alt": "",
+      "width": 222,
+      "height": 30,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/2QNTjNPcTqbXDNeLZu9nvQ5cfk.svg?width=14&height=14",
+      "alt": "",
+      "width": 14,
+      "height": 14,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/0C1vcaxEogwurJk85QmyxdnhYVQ.svg?width=10&height=10",
+      "alt": "",
+      "width": 10,
+      "height": 10,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/oxbfnz5RZXEMktB7ZjihwcVT4.png?width=654&height=1004",
+      "alt": "",
+      "width": 326,
+      "height": 500,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/tpJTm0oRpVO7SnuEC3qbazTO0.png?width=134&height=830",
+      "alt": "",
+      "width": 509,
+      "height": 3158,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/tpJTm0oRpVO7SnuEC3qbazTO0.png?width=134&height=830",
+      "alt": "",
+      "width": 509,
+      "height": 3158,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/tpJTm0oRpVO7SnuEC3qbazTO0.png?width=134&height=830",
+      "alt": "",
+      "width": 509,
+      "height": 3158,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/tpJTm0oRpVO7SnuEC3qbazTO0.png?width=134&height=830",
+      "alt": "",
+      "width": 509,
+      "height": 3158,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/tpJTm0oRpVO7SnuEC3qbazTO0.png?width=134&height=830",
+      "alt": "",
+      "width": 509,
+      "height": 3158,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/tpJTm0oRpVO7SnuEC3qbazTO0.png?width=134&height=830",
+      "alt": "",
+      "width": 509,
+      "height": 3156,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/TnSKI6JLjfFdeiJhQ77zcRLUSAU.png?width=2880&height=1700",
+      "alt": "",
+      "width": 1440,
+      "height": 850,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/p5zQVb2EmUOwqeODVyfVwiN99g.svg?width=222&height=30",
+      "alt": "",
+      "width": 222,
+      "height": 30,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/2QNTjNPcTqbXDNeLZu9nvQ5cfk.svg?width=14&height=14",
+      "alt": "",
+      "width": 14,
+      "height": 14,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/vNQvt31w36pg0kmsxDn6PW1yyIc.png?width=473&height=473",
+      "alt": "",
+      "width": 473,
+      "height": 473,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/p5zQVb2EmUOwqeODVyfVwiN99g.svg?width=222&height=30",
+      "alt": "",
+      "width": 222,
+      "height": 30,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/2QNTjNPcTqbXDNeLZu9nvQ5cfk.svg?width=14&height=14",
+      "alt": "",
+      "width": 14,
+      "height": 14,
+      "className": "",
+      "parentTag": "div"
+    },
+    {
+      "src": "https://framerusercontent.com/images/WBt5dUwdnLj38vSQBFCkG6nVBcc.svg?width=1376&height=1",
+      "alt": "",
+      "width": 1378,
+      "height": 1,
+      "className": "",
+      "parentTag": "div"
+    }
+  ],
+  "bgImages": [
+    {
+      "tag": "div",
+      "className": "framer-9ag02g",
+      "bg": "url(\"data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 xmlns:xlink=%22http://www.w3.org/1999/xlink%22 viewBox=%220 0 48 48%22><path d=%22M 19.957 20.92 C 19.687 21.002 19.963 21.557 19.69 21.713 C 19.416 21.87 19.163 21.682 18.966 21.978 C 18.769 22.274 18.372 22.37 18.353 22.57 C 18.333 22.77 18.048 22.508 17.953 22.725 C 17.858 22.941 17.728 23 17.502 23.047 C 17.277 23.094 16.782 23.437 16.739 23.699 C 16.697 23.96 16.333 23.944 16.184 24.004 C 16.137 24.022 16.092 24.029 16.053 24.028 C 16.036 24.028 16.014 24.014 15.997 23.997 L 15.997 23.997 C 15.975 23.975 15.96 23.948 15.968 23.934 C 16.006 23.869 16.048 23.756 16.061 23.586 C 16.085 23.268 16.266 23.412 16.421 23.106 C 16.576 22.799 16.563 22.51 16.932 22.336 C 17.301 22.163 16.955 21.691 17.569 21.54 C 18.184 21.389 17.797 20.921 18.121 20.482 C 18.446 20.044 19.164 19.798 19.375 19.548 C 19.585 19.299 19.844 18.94 20.227 18.67 C 20.609 18.4 20.87 17.855 21.33 17.596 C 21.791 17.337 22.427 16.955 22.748 16.805 C 23.068 16.655 23.145 16.617 23.319 16.339 C 23.419 16.179 23.626 16.028 23.888 15.986 C 24.02 15.966 24.08 16.06 24.04 16.174 C 23.982 16.34 23.854 16.396 23.892 16.55 C 23.969 16.858 23.994 16.981 23.736 17.015 C 23.478 17.048 23.665 17.372 23.55 17.428 C 23.436 17.483 23.287 17.331 22.971 17.879 C 22.655 18.427 22.448 18.694 22.312 18.885 C 22.176 19.076 21.704 19.287 21.484 19.601 C 21.265 19.915 20.68 20.414 20.538 20.709 C 20.397 21.005 20.228 20.837 19.957 20.92 Z M 20.92 28.043 C 21.002 28.313 21.557 28.037 21.713 28.31 C 21.87 28.584 21.682 28.837 21.978 29.034 C 22.274 29.231 22.37 29.628 22.57 29.647 C 22.77 29.667 22.508 29.952 22.725 30.047 C 22.941 30.142 23 30.272 23.047 30.498 C 23.094 30.723 23.437 31.218 23.699 31.261 C 23.96 31.303 23.944 31.667 24.004 31.816 C 24.022 31.863 24.029 31.908 24.028 31.947 C 24.028 31.964 24.014 31.986 23.997 32.003 L 23.997 32.003 C 23.975 32.025 23.948 32.04 23.934 32.032 C 23.869 31.994 23.756 31.952 23.586 31.939 C 23.268 31.915 23.412 31.734 23.106 31.579 C 22.799 31.424 22.51 31.437 22.336 31.068 C 22.163 30.699 21.691 31.045 21.54 30.431 C 21.389 29.816 20.921 30.203 20.482 29.879 C 20.044 29.554 19.798 28.836 19.548 28.625 C 19.299 28.415 18.94 28.156 18.67 27.773 C 18.4 27.391 17.855 27.13 17.596 26.67 C 17.337 26.209 16.955 25.573 16.805 25.252 C 16.655 24.932 16.617 24.855 16.339 24.681 C 16.179 24.581 16.028 24.374 15.986 24.112 C 15.966 23.98 16.06 23.92 16.174 23.96 C 16.34 24.018 16.396 24.146 16.55 24.108 C 16.858 24.031 16.981 24.006 17.015 24.264 C 17.048 24.522 17.372 24.335 17.428 24.45 C 17.483 24.564 17.331 24.713 17.879 25.029 C 18.427 25.345 18.694 25.552 18.885 25.688 C 19.076 25.824 19.287 26.296 19.601 26.516 C 19.915 26.735 20.414 27.32 20.709 27.462 C 21.005 27.603 20.837 27.772 20.92 28.043 Z M 23.038 24.62 C 22.685 24.487 22.407 25.075 21.976 24.992 C 21.546 24.909 21.481 24.597 20.988 24.667 C 20.495 24.737 20.002 24.524 19.783 24.652 C 19.563 24.78 19.54 24.393 19.228 24.479 C 18.917 24.565 18.728 24.514 18.455 24.388 C 18.183 24.263 17.345 24.155 17.041 24.31 C 16.736 24.464 16.389 24.196 16.18 24.132 C 16.115 24.113 16.064 24.085 16.024 24.057 C 16.008 24.045 16 24.02 16 23.995 C 16 23.995 16 23.995 16 23.995 C 16 23.965 16.012 23.934 16.033 23.93 C 16.137 23.912 16.292 23.862 16.475 23.75 C 16.817 23.542 16.854 23.772 17.315 23.665 C 17.777 23.558 18.054 23.344 18.596 23.483 C 19.139 23.621 19.264 23.042 20.03 23.37 C 20.795 23.698 20.876 23.093 21.639 23.012 C 22.403 22.932 23.366 23.266 23.826 23.238 C 24.287 23.211 24.905 23.14 25.557 23.22 C 26.209 23.3 27.014 23.098 27.734 23.241 C 28.454 23.383 29.472 23.563 29.943 23.684 C 30.413 23.804 30.528 23.831 30.98 23.758 C 31.24 23.715 31.599 23.755 31.902 23.911 C 32.054 23.989 32.02 24.099 31.866 24.151 C 31.642 24.227 31.458 24.176 31.342 24.313 C 31.111 24.585 31.013 24.69 30.722 24.531 C 30.43 24.372 30.293 24.733 30.123 24.691 C 29.953 24.65 29.956 24.437 29.092 24.601 C 28.228 24.765 27.754 24.807 27.427 24.846 C 27.1 24.885 26.416 24.701 25.883 24.768 C 25.35 24.834 24.266 24.773 23.829 24.882 C 23.392 24.991 23.391 24.753 23.038 24.62 Z M 4.83 16.39 C 6.033 13.835 6.72 11.509 9.296 9.018 C 11.986 6.709 12.587 6.591 16.177 4.865 C 18.921 3.662 21.951 3.365 24 3.39 C 24.71 3.391 25.305 3.416 25.762 3.422 C 27.548 3.494 27.692 3.848 30.113 4.449 C 32.524 5.146 33.892 5.925 35.625 7.248 C 37.551 8.395 41.789 13.604 42.642 15.928 C 43.788 18.103 44.062 20.941 44.083 22.578 C 44.099 23.096 44.081 23.496 44.056 23.808 C 44.045 23.939 44.02 24 43.995 24 C 43.995 24 43.995 24 43.995 24 C 43.965 24 43.935 23.906 43.929 23.738 C 43.9 22.93 43.784 21.71 43.41 20.333 C 42.617 17.818 42.845 17.407 41.103 14.287 C 39.162 11.304 37.588 9.781 34.205 7.401 C 30.662 5.35 29.546 5.237 24 4.642 C 23.926 4.638 23.851 4.634 23.775 4.631 C 17.949 4.772 17.249 5.671 12.588 8.791 C 7.822 12.111 4.747 19.169 4.806 22.687 C 4.781 23.11 4.769 23.542 4.773 24 C 4.776 27.294 5.798 31.448 8.259 35.032 C 10.96 39.203 16.57 42.556 21.995 43.138 C 22.63 43.22 23.302 43.275 24 43.293 C 29.304 43.648 35.351 40.508 37.602 38.228 C 40.211 35.71 40.777 34.903 42.199 31.704 C 42.972 29.838 43.678 27.136 43.897 24.77 C 43.998 23.58 44.117 23.845 44.123 25.059 C 44.108 26.843 43.745 28.27 43.643 29.191 C 43.402 31.031 43.236 31.876 42.001 33.882 C 40.712 35.838 40.267 36.894 39.32 37.909 C 38.228 38.73 38.642 39.3 32.566 42.741 C 29.169 44.375 26.244 44.731 24 44.778 C 22.05 44.805 20.559 44.579 19.346 44.325 C 16.683 43.901 11.542 41.298 8.657 37.996 C 5.739 35.355 2.887 28.188 3.149 24 C 3.14 23.471 3.15 23.005 3.164 22.596 C 3.432 19.021 3.765 19.031 4.83 16.39 Z%22 fill=%22rgb(225,225,225)%22></path></svg>\")"
+    },
+    {
+      "tag": "div",
+      "className": "framer-9ag02g",
+      "bg": "url(\"data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 xmlns:xlink=%22http://www.w3.org/1999/xlink%22 viewBox=%220 0 48 48%22><path d=%22M 19.957 20.92 C 19.687 21.002 19.963 21.557 19.69 21.713 C 19.416 21.87 19.163 21.682 18.966 21.978 C 18.769 22.274 18.372 22.37 18.353 22.57 C 18.333 22.77 18.048 22.508 17.953 22.725 C 17.858 22.941 17.728 23 17.502 23.047 C 17.277 23.094 16.782 23.437 16.739 23.699 C 16.697 23.96 16.333 23.944 16.184 24.004 C 16.137 24.022 16.092 24.029 16.053 24.028 C 16.036 24.028 16.014 24.014 15.997 23.997 L 15.997 23.997 C 15.975 23.975 15.96 23.948 15.968 23.934 C 16.006 23.869 16.048 23.756 16.061 23.586 C 16.085 23.268 16.266 23.412 16.421 23.106 C 16.576 22.799 16.563 22.51 16.932 22.336 C 17.301 22.163 16.955 21.691 17.569 21.54 C 18.184 21.389 17.797 20.921 18.121 20.482 C 18.446 20.044 19.164 19.798 19.375 19.548 C 19.585 19.299 19.844 18.94 20.227 18.67 C 20.609 18.4 20.87 17.855 21.33 17.596 C 21.791 17.337 22.427 16.955 22.748 16.805 C 23.068 16.655 23.145 16.617 23.319 16.339 C 23.419 16.179 23.626 16.028 23.888 15.986 C 24.02 15.966 24.08 16.06 24.04 16.174 C 23.982 16.34 23.854 16.396 23.892 16.55 C 23.969 16.858 23.994 16.981 23.736 17.015 C 23.478 17.048 23.665 17.372 23.55 17.428 C 23.436 17.483 23.287 17.331 22.971 17.879 C 22.655 18.427 22.448 18.694 22.312 18.885 C 22.176 19.076 21.704 19.287 21.484 19.601 C 21.265 19.915 20.68 20.414 20.538 20.709 C 20.397 21.005 20.228 20.837 19.957 20.92 Z M 20.92 28.043 C 21.002 28.313 21.557 28.037 21.713 28.31 C 21.87 28.584 21.682 28.837 21.978 29.034 C 22.274 29.231 22.37 29.628 22.57 29.647 C 22.77 29.667 22.508 29.952 22.725 30.047 C 22.941 30.142 23 30.272 23.047 30.498 C 23.094 30.723 23.437 31.218 23.699 31.261 C 23.96 31.303 23.944 31.667 24.004 31.816 C 24.022 31.863 24.029 31.908 24.028 31.947 C 24.028 31.964 24.014 31.986 23.997 32.003 L 23.997 32.003 C 23.975 32.025 23.948 32.04 23.934 32.032 C 23.869 31.994 23.756 31.952 23.586 31.939 C 23.268 31.915 23.412 31.734 23.106 31.579 C 22.799 31.424 22.51 31.437 22.336 31.068 C 22.163 30.699 21.691 31.045 21.54 30.431 C 21.389 29.816 20.921 30.203 20.482 29.879 C 20.044 29.554 19.798 28.836 19.548 28.625 C 19.299 28.415 18.94 28.156 18.67 27.773 C 18.4 27.391 17.855 27.13 17.596 26.67 C 17.337 26.209 16.955 25.573 16.805 25.252 C 16.655 24.932 16.617 24.855 16.339 24.681 C 16.179 24.581 16.028 24.374 15.986 24.112 C 15.966 23.98 16.06 23.92 16.174 23.96 C 16.34 24.018 16.396 24.146 16.55 24.108 C 16.858 24.031 16.981 24.006 17.015 24.264 C 17.048 24.522 17.372 24.335 17.428 24.45 C 17.483 24.564 17.331 24.713 17.879 25.029 C 18.427 25.345 18.694 25.552 18.885 25.688 C 19.076 25.824 19.287 26.296 19.601 26.516 C 19.915 26.735 20.414 27.32 20.709 27.462 C 21.005 27.603 20.837 27.772 20.92 28.043 Z M 23.038 24.62 C 22.685 24.487 22.407 25.075 21.976 24.992 C 21.546 24.909 21.481 24.597 20.988 24.667 C 20.495 24.737 20.002 24.524 19.783 24.652 C 19.563 24.78 19.54 24.393 19.228 24.479 C 18.917 24.565 18.728 24.514 18.455 24.388 C 18.183 24.263 17.345 24.155 17.041 24.31 C 16.736 24.464 16.389 24.196 16.18 24.132 C 16.115 24.113 16.064 24.085 16.024 24.057 C 16.008 24.045 16 24.02 16 23.995 C 16 23.995 16 23.995 16 23.995 C 16 23.965 16.012 23.934 16.033 23.93 C 16.137 23.912 16.292 23.862 16.475 23.75 C 16.817 23.542 16.854 23.772 17.315 23.665 C 17.777 23.558 18.054 23.344 18.596 23.483 C 19.139 23.621 19.264 23.042 20.03 23.37 C 20.795 23.698 20.876 23.093 21.639 23.012 C 22.403 22.932 23.366 23.266 23.826 23.238 C 24.287 23.211 24.905 23.14 25.557 23.22 C 26.209 23.3 27.014 23.098 27.734 23.241 C 28.454 23.383 29.472 23.563 29.943 23.684 C 30.413 23.804 30.528 23.831 30.98 23.758 C 31.24 23.715 31.599 23.755 31.902 23.911 C 32.054 23.989 32.02 24.099 31.866 24.151 C 31.642 24.227 31.458 24.176 31.342 24.313 C 31.111 24.585 31.013 24.69 30.722 24.531 C 30.43 24.372 30.293 24.733 30.123 24.691 C 29.953 24.65 29.956 24.437 29.092 24.601 C 28.228 24.765 27.754 24.807 27.427 24.846 C 27.1 24.885 26.416 24.701 25.883 24.768 C 25.35 24.834 24.266 24.773 23.829 24.882 C 23.392 24.991 23.391 24.753 23.038 24.62 Z M 4.83 16.39 C 6.033 13.835 6.72 11.509 9.296 9.018 C 11.986 6.709 12.587 6.591 16.177 4.865 C 18.921 3.662 21.951 3.365 24 3.39 C 24.71 3.391 25.305 3.416 25.762 3.422 C 27.548 3.494 27.692 3.848 30.113 4.449 C 32.524 5.146 33.892 5.925 35.625 7.248 C 37.551 8.395 41.789 13.604 42.642 15.928 C 43.788 18.103 44.062 20.941 44.083 22.578 C 44.099 23.096 44.081 23.496 44.056 23.808 C 44.045 23.939 44.02 24 43.995 24 C 43.995 24 43.995 24 43.995 24 C 43.965 24 43.935 23.906 43.929 23.738 C 43.9 22.93 43.784 21.71 43.41 20.333 C 42.617 17.818 42.845 17.407 41.103 14.287 C 39.162 11.304 37.588 9.781 34.205 7.401 C 30.662 5.35 29.546 5.237 24 4.642 C 23.926 4.638 23.851 4.634 23.775 4.631 C 17.949 4.772 17.249 5.671 12.588 8.791 C 7.822 12.111 4.747 19.169 4.806 22.687 C 4.781 23.11 4.769 23.542 4.773 24 C 4.776 27.294 5.798 31.448 8.259 35.032 C 10.96 39.203 16.57 42.556 21.995 43.138 C 22.63 43.22 23.302 43.275 24 43.293 C 29.304 43.648 35.351 40.508 37.602 38.228 C 40.211 35.71 40.777 34.903 42.199 31.704 C 42.972 29.838 43.678 27.136 43.897 24.77 C 43.998 23.58 44.117 23.845 44.123 25.059 C 44.108 26.843 43.745 28.27 43.643 29.191 C 43.402 31.031 43.236 31.876 42.001 33.882 C 40.712 35.838 40.267 36.894 39.32 37.909 C 38.228 38.73 38.642 39.3 32.566 42.741 C 29.169 44.375 26.244 44.731 24 44.778 C 22.05 44.805 20.559 44.579 19.346 44.325 C 16.683 43.901 11.542 41.298 8.657 37.996 C 5.739 35.355 2.887 28.188 3.149 24 C 3.14 23.471 3.15 23.005 3.164 22.596 C 3.432 19.021 3.765 19.031 4.83 16.39 Z%22 fill=%22rgb(225,225,225)%22></path></svg>\")"
+    }
+  ],
+  "videos": [
+    {
+      "src": "https://video.gumlet.io/6910a6ba9ea9e592e8288fe7/6910b3ff9ea9e592e8292fd3/main.mp4",
+      "poster": "https://framerusercontent.com/images/iX3ULVJMX4JHe4U8EiUMf6Tl04.png?width=1856&height=2464",
+      "autoplay": false,
+      "loop": true,
+      "muted": true
+    },
+    {
+      "src": "https://video.gumlet.io/6910a6ba9ea9e592e8288fe7/6910b435f72550e2c5ded7e7/main.mp4",
+      "poster": "https://framerusercontent.com/images/XlYJaAJum5NOJPjh0syAr3GUMXQ.png?width=1344&height=896",
+      "autoplay": false,
+      "loop": true,
+      "muted": true
+    },
+    {
+      "src": "https://video.gumlet.io/6910a6ba9ea9e592e8288fe7/6910b435ce77a2ba2ffecbac/main.mp4",
+      "poster": "https://framerusercontent.com/images/uxeSmFf3T2ksE0MFR4pZujlOQ0.png?width=1344&height=896",
+      "autoplay": false,
+      "loop": true,
+      "muted": true
+    },
+    {
+      "src": "https://video.gumlet.io/6910a6ba9ea9e592e8288fe7/6910b435ce77a2ba2ffecba2/main.mp4",
+      "poster": "https://framerusercontent.com/images/OwlMh4pJe5DKtcVdBpfOwHvQQMw.png?width=1344&height=896",
+      "autoplay": false,
+      "loop": true,
+      "muted": true
+    },
+    {
+      "src": "https://video.gumlet.io/6910a6ba9ea9e592e8288fe7/6910b435ce77a2ba2ffecba4/main.mp4",
+      "poster": "https://framerusercontent.com/images/IogUsabXu2ujvvagmxsWRKKiLPY.png?width=928&height=1232",
+      "autoplay": false,
+      "loop": true,
+      "muted": true
+    },
+    {
+      "src": "https://video.gumlet.io/6910a6ba9ea9e592e8288fe7/6910b2b79ea9e592e8292129/main.mp4",
+      "poster": "https://framerusercontent.com/images/fyYsBSr36qf6ZY7gBcy1lQ9cyeo.png?width=3200&height=2400",
+      "autoplay": false,
+      "loop": true,
+      "muted": true
+    },
+    {
+      "src": "https://video.gumlet.io/6910a6ba9ea9e592e8288fe7/6910b7be9ea9e592e8295d0d/main.mp4",
+      "poster": "https://framerusercontent.com/images/8wG4Va8Wj86M5QyVc5piVXbFHrs.png?width=663&height=887",
+      "autoplay": false,
+      "loop": true,
+      "muted": true
+    },
+    {
+      "src": "https://framerusercontent.com/assets/sd31T8PgtrZxXpNJiI0gKsu2EQ.mp4",
+      "poster": "https://framerusercontent.com/images/sIfCobtzl5w1Fj8WBnrOVYJ6UL8.png?width=108&height=78",
+      "autoplay": false,
+      "loop": true,
+      "muted": true
+    },
+    {
+      "src": "https://framerusercontent.com/assets/QPjFGbKsqi11EPKNSLbQJU2tvM.mp4",
+      "poster": "https://framerusercontent.com/images/iAvUpyL1z74P2FJQhHSL6PCp4.png?width=108&height=78",
+      "autoplay": false,
+      "loop": true,
+      "muted": true
+    },
+    {
+      "src": "https://framerusercontent.com/assets/xC0nOBuyXVKz58xcuAI1GM6ZLRQ.mp4",
+      "poster": "https://framerusercontent.com/images/tG1kmgIB7UPRxS8OBry0gqmGhmY.png?width=108&height=78",
+      "autoplay": false,
+      "loop": true,
+      "muted": true
+    },
+    {
+      "src": "https://framerusercontent.com/assets/kc85wKDgM4E3t1QYv4Vm3uTnWQ.mp4",
+      "poster": "https://framerusercontent.com/images/bs4n3Ecn9NnyueqzRV6yW58nSOo.png?width=108&height=78",
+      "autoplay": false,
+      "loop": true,
+      "muted": true
+    },
+    {
+      "src": "https://framerusercontent.com/assets/QYXrYnhltqK7MeDFjSilJBdeIcQ.mp4",
+      "poster": "https://framerusercontent.com/images/MToS3hpxJDeLEM91F8IXaa2WVI.png?width=108&height=78",
+      "autoplay": false,
+      "loop": true,
+      "muted": true
+    }
+  ],
+  "svgCount": 129,
+  "svgs": [
+    {
+      "id": 0,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 84 26\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1847724877_1988\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 1,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 211 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg110990508_7790\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 2,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 211 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg110990508_7790\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 3,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 24 24\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg157979855_30254\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 4,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 24 24\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg157979855_30254\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 5,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 24 24\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg157979855_30254\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 6,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 24 24\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg157979855_30254\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 7,
+      "html": "<svg class=\"framer-faZej framer-19fjy72\" role=\"presentation\" viewBox=\"0 0 24 24\" style=\"--1ww558a: 2; --4rxgx6: rgb(255, 255, 255); transform: translate(-50%, -50%); opacity: 1;\"><use href=\"#132019778\"></use></svg>",
+      "className": {},
+      "width": 24,
+      "height": 24
+    },
+    {
+      "id": 8,
+      "html": "<svg class=\"framer-faZej framer-9ij3cd\" role=\"presentation\" viewBox=\"0 0 24 24\" style=\"--1ww558a: 2; --4rxgx6: rgb(255, 255, 255); opacity: 1;\"><use href=\"#132019778\"></use></svg>",
+      "className": {},
+      "width": 24,
+      "height": 24
+    },
+    {
+      "id": 9,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 51 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg-792990362_9749\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 10,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 51 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg-792990362_9749\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 11,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 51 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg-792990362_9749\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 12,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 51 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg-792990362_9749\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 13,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 51 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg-792990362_9749\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 14,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 51 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg-792990362_9749\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 15,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 51 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg-792990362_9749\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 16,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 51 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg-792990362_9749\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 17,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 51 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg-792990362_9749\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 18,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 51 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg-792990362_9749\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 19,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 51 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg-792990362_9749\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 20,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 51 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg-792990362_9749\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 21,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 51 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg-792990362_9749\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 22,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 51 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg-792990362_9749\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 23,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 51 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg-792990362_9749\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 24,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 51 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg-792990362_9749\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 25,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 51 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg-792990362_9749\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 26,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 51 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg-792990362_9749\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 27,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 51 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg-792990362_9749\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 28,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 51 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg-792990362_9749\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 29,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 52 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1094340002_9746\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 30,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 52 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1094340002_9746\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 31,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 52 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1094340002_9746\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 32,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 52 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1094340002_9746\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 33,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 52 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1094340002_9746\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 34,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 52 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1094340002_9746\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 35,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 52 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1094340002_9746\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 36,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 52 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1094340002_9746\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 37,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 52 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1094340002_9746\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 38,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 52 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1094340002_9746\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 39,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 52 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1094340002_9746\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 40,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 52 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1094340002_9746\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 41,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 52 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1094340002_9746\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 42,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 52 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1094340002_9746\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 43,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 52 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1094340002_9746\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 44,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 52 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1094340002_9746\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 45,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 52 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1094340002_9746\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 46,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 52 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1094340002_9746\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 47,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 52 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1094340002_9746\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 48,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 52 51\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1094340002_9746\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 49,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 678 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1163712436_7827\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 50,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 678 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1122530521_7807\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 51,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 678 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1163712436_7827\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 52,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 678 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1122530521_7807\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 53,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 678 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1163712436_7827\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 54,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 678 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1122530521_7807\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 55,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 678 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1163712436_7827\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 56,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 678 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1122530521_7807\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 57,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 678 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1163712436_7827\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 58,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 678 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1122530521_7807\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 59,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 678 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1163712436_7827\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 60,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 678 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1122530521_7807\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 61,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 678 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1163712436_7827\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 62,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 678 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1122530521_7807\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 63,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 678 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1163712436_7827\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 64,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 678 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1122530521_7807\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 65,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 678 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1163712436_7827\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 66,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 678 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1122530521_7807\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 67,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 678 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1163712436_7827\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 68,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 678 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1122530521_7807\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 69,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 678 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg1163712436_7827\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 70,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 211 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg899428118_7790\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 71,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 211 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg899428118_7790\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 72,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 16 12\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg534908685_15231\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 73,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 16 12\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg534908685_15231\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 74,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 16 12\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg534908685_15231\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 75,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 16 12\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg534908685_15231\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 76,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 16 12\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg534908685_15231\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 77,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 16 12\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg534908685_15231\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 78,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 16 12\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg534908685_15231\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 79,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 16 12\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg534908685_15231\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 80,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 16 12\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg534908685_15231\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 81,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 16 12\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg534908685_15231\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 82,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 16 12\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg534908685_15231\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 83,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 16 12\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg534908685_15231\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 84,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 16 12\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg534908685_15231\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 85,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 16 12\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg534908685_15231\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 86,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 211 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg110990508_7790\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 87,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 211 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg110990508_7790\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 88,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 444 444\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg-1146403534_15320\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 89,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 678 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg95217452_7829\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 90,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 678 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg-2121207727_7809\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 91,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 678 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg95217452_7829\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 92,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 678 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg-2121207727_7809\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 93,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 678 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg95217452_7829\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 94,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 678 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg-2121207727_7809\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 95,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 678 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg95217452_7829\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 96,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 678 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg-2121207727_7809\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 97,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 678 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg95217452_7829\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 98,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 678 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg-2121207727_7809\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    },
+    {
+      "id": 99,
+      "html": "<svg style=\"width:100%;height:100%;\" viewBox=\"0 0 678 3\" preserveAspectRatio=\"none\" width=\"100%\" height=\"100%\"><use href=\"#svg95217452_7829\"></use></svg>",
+      "className": {},
+      "width": "100%",
+      "height": "100%"
+    }
+  ],
+  "sections": [
+    {
+      "id": "",
+      "tag": "section",
+      "className": "",
+      "headings": [],
+      "snippets": [
+        "Prime Clicks",
+        "Prime Clicks",
+        "Prime Clicks",
+        "Prime Clicks",
+        "Prime Clicks",
+        "Prime Clicks"
+      ],
+      "styles": {
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "fontFamily": "sans-serif",
+        "color": "rgb(0, 0, 0)",
+        "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+        "padding": "10px",
+        "paddingTop": "10px",
+        "paddingRight": "10px",
+        "paddingBottom": "10px",
+        "paddingLeft": "10px",
+        "width": "1440px",
+        "height": "120px",
+        "maxWidth": "100%",
+        "maxHeight": "100%",
+        "display": "flex",
+        "flexDirection": "row",
+        "alignItems": "center",
+        "border": "0px none rgb(0, 0, 0)",
+        "position": "static",
+        "opacity": "1",
+        "transition": "all"
+      },
+      "rect": {}
+    },
+    {
+      "id": "",
+      "tag": "section",
+      "className": "",
+      "headings": [],
+      "snippets": [
+        "Sabsus Product",
+        "Sabsus Product",
+        "Sabsus Product",
+        "Sabsus Product",
+        "Sabsus Product"
+      ],
+      "styles": {
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "fontFamily": "sans-serif",
+        "color": "rgb(0, 0, 0)",
+        "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+        "padding": "10px",
+        "paddingTop": "10px",
+        "paddingRight": "10px",
+        "paddingBottom": "10px",
+        "paddingLeft": "10px",
+        "width": "1440px",
+        "height": "120px",
+        "maxWidth": "100%",
+        "maxHeight": "100%",
+        "display": "flex",
+        "flexDirection": "row",
+        "alignItems": "center",
+        "border": "0px none rgb(0, 0, 0)",
+        "position": "static",
+        "opacity": "1",
+        "transition": "all"
+      },
+      "rect": {}
+    },
+    {
+      "id": "",
+      "tag": "section",
+      "className": "",
+      "headings": [],
+      "snippets": [
+        "AirTexno",
+        "AirTexno",
+        "AirTexno",
+        "AirTexno",
+        "AirTexno",
+        "AirTexno",
+        "AirTexno"
+      ],
+      "styles": {
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "fontFamily": "sans-serif",
+        "color": "rgb(0, 0, 0)",
+        "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+        "padding": "10px",
+        "paddingTop": "10px",
+        "paddingRight": "10px",
+        "paddingBottom": "10px",
+        "paddingLeft": "10px",
+        "width": "1440px",
+        "height": "120px",
+        "maxWidth": "100%",
+        "maxHeight": "100%",
+        "display": "flex",
+        "flexDirection": "row",
+        "alignItems": "center",
+        "border": "0px none rgb(0, 0, 0)",
+        "position": "static",
+        "opacity": "1",
+        "transition": "all"
+      },
+      "rect": {}
+    },
+    {
+      "id": "",
+      "tag": "section",
+      "className": "",
+      "headings": [],
+      "snippets": [],
+      "styles": {
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "fontFamily": "sans-serif",
+        "color": "rgb(0, 0, 0)",
+        "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+        "padding": "10px",
+        "paddingTop": "10px",
+        "paddingRight": "10px",
+        "paddingBottom": "10px",
+        "paddingLeft": "10px",
+        "width": "1440px",
+        "height": "120px",
+        "maxWidth": "100%",
+        "maxHeight": "100%",
+        "display": "flex",
+        "flexDirection": "row",
+        "alignItems": "center",
+        "border": "0px none rgb(0, 0, 0)",
+        "position": "static",
+        "opacity": "1",
+        "transition": "all"
+      },
+      "rect": {}
+    },
+    {
+      "id": "",
+      "tag": "section",
+      "className": "",
+      "headings": [],
+      "snippets": [
+        "Create Your Digital Identity",
+        "Identity",
+        "Craft Experiences, Not Just Websites",
+        "Experiences",
+        "I Design Your Story, You Tell It",
+        "Design",
+        "I Shape Digital Connections",
+        "Digital"
+      ],
+      "styles": {
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "fontFamily": "sans-serif",
+        "color": "rgb(0, 0, 0)",
+        "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+        "width": "3808px",
+        "height": "80px",
+        "maxWidth": "100%",
+        "maxHeight": "100%",
+        "display": "flex",
+        "flexDirection": "row",
+        "alignItems": "center",
+        "border": "0px none rgb(0, 0, 0)",
+        "position": "static",
+        "opacity": "1",
+        "transition": "all"
+      },
+      "rect": {}
+    },
+    {
+      "id": "",
+      "tag": "section",
+      "className": "",
+      "headings": [],
+      "snippets": [
+        "Create Your Digital Identity",
+        "Identity",
+        "Craft Experiences, Not Just Websites",
+        "Experiences",
+        "I Design Your Story, You Tell It",
+        "Design",
+        "I Shape Digital Connections",
+        "Digital"
+      ],
+      "styles": {
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "fontFamily": "sans-serif",
+        "color": "rgb(0, 0, 0)",
+        "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+        "width": "3808px",
+        "height": "80px",
+        "maxWidth": "100%",
+        "maxHeight": "100%",
+        "display": "flex",
+        "flexDirection": "row",
+        "alignItems": "center",
+        "border": "0px none rgb(0, 0, 0)",
+        "position": "static",
+        "opacity": "1",
+        "transition": "all"
+      },
+      "rect": {}
+    }
+  ]
+}

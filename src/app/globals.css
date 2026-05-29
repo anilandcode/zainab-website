@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+/* ----------------------------------------------------
+   1. Typography & Fonts Definition
+   ---------------------------------------------------- */
+@font-face {
+  font-family: "Helvetica Now Display Light";
+  src: url("https://framerusercontent.com/assets/ogm78i9MnOKnti3SxAWuiZ358O8.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 300;
+}
+@font-face {
+  font-family: "Helvetica Now Display Regular";
+  src: url("https://framerusercontent.com/assets/aF4jiasJv9sAvyjG09EEw9px8.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Helvetica Now Display Regular Italic";
+  src: url("https://framerusercontent.com/assets/JXMxyOZmktOoUfp2pG2mgt1AAaU.woff2") format("woff2");
+  font-display: swap;
+  font-style: italic;
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Helvetica Now Display Light Italic";
+  src: url("https://framerusercontent.com/assets/erWPKEdEbejWFAzfKHS7v0et1yA.woff2") format("woff2");
+  font-display: swap;
+  font-style: italic;
+  font-weight: 300;
+}
+@font-face {
+  font-family: "Nyght Serif Light Italic";
+  src: url("https://framerusercontent.com/assets/ihEZrgas5Cg5IOLkM5YW3nComBQ.woff") format("woff");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 300;
+}
+@font-face {
+  font-family: "Nyght Serif Regular Italic";
+  src: url("https://framerusercontent.com/assets/4T8xDOQBxQtTZ99RhSvOjDjUaA.woff") format("woff");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Nyght Serif Regular";
+  src: url("https://framerusercontent.com/assets/5sojjpFLcc9oU4mEcsGm2umyvgc.woff") format("woff");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400;
+}
+
+/* ----------------------------------------------------
+   2. Theme Tokens & CSS Variables
+   ---------------------------------------------------- */
+:root {
+  --background: #000000;
+  --foreground: #e1e1e1;
+  --accent-yellow: #fcc84e;
+  --accent-pink: #ee0ba9;
+  
+  --token-border: #e1e1e140;
+  --token-muted: #e1e1e18c;
+  --token-overlay: rgba(0, 0, 0, 0.5);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-accent-yellow: var(--accent-yellow);
+  --color-accent-pink: var(--accent-pink);
+  --color-border-token: var(--token-border);
+  --color-muted-token: var(--token-muted);
+  
+  --font-sans: "Helvetica Now Display Regular", sans-serif;
+  --font-display-light: "Helvetica Now Display Light", sans-serif;
+  --font-display-regular: "Helvetica Now Display Regular", sans-serif;
+  --font-display-regular-italic: "Helvetica Now Display Regular Italic", sans-serif;
+  --font-display-light-italic: "Helvetica Now Display Light Italic", sans-serif;
+  
+  --font-serif: "Nyght Serif Regular", serif;
+  --font-serif-italic: "Nyght Serif Regular Italic", serif;
+  --font-serif-light-italic: "Nyght Serif Light Italic", serif;
+
+  --animate-marquee: marquee 30s linear infinite;
+  --animate-marquee-reverse: marquee-reverse 30s linear infinite;
+  
+  @keyframes marquee {
+    0% { transform: translateX(0%); }
+    100% { transform: translateX(-50%); }
+  }
+  @keyframes marquee-reverse {
+    0% { transform: translateX(-50%); }
+    100% { transform: translateX(0%); }
+  }
+}
+
+/* ----------------------------------------------------
+   3. Global Layout & Reset Styles
+   ---------------------------------------------------- */
+html, body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom premium scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #1c1c1c;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #333333;
+}
+
+/* Hide scrollbar when required */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Modern text outlines */
+.text-outline {
+  -webkit-text-stroke: 1px rgba(225, 225, 225, 0.4);
+  color: transparent;
+}
+
+/* Glassmorphism overlays */
+.glass-panel {
+  background: rgba(20, 20, 20, 0.5);
+  backdrop-filter: blur(16px) saturate(180%);
+  border: 1px solid rgba(225, 225, 225, 0.1);
+}
